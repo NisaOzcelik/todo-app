@@ -1,0 +1,19 @@
+@import "tailwindcss";
+.todo-scroll::-webkit-scrollbar {
+    width: 10px;
+}
+
+.todo-scroll::-webkit-scrollbar-track {
+    background: #D6DAC8;
+
+    border-radius: 8px;
+}
+
+.todo-scroll::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 8px;
+}
+
+.todo-scroll::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
